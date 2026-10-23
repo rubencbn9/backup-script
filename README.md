@@ -1,4 +1,4 @@
-mixed
+hard
 
 Backup Script
  este script es una herramienta para automatizar la generacion de backups de carpetas	
