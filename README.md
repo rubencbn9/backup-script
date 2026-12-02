@@ -1,5 +1,4 @@
-
-# Backup Script
+Backup Script
  este script es una herramienta para automatizar la generacion de backups de carpetas	
  se ha creado con el proposito de practicar y mejorar mis habilidades con bash scripting
  
